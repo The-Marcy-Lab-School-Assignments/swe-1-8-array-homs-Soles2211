@@ -240,7 +240,8 @@ numberOfLongWords(["cat", "dog"]);
 ```
 
 ### Question 11: numberOfCharacters
-Given a string return an object with the count of each character in the string. All characters must be tracked, even spaces. Meaning, don't skip over spaces. Be sure to check the tests on this one to make sure you're getting the right object output.
+Given a string return an object with the count of each character in the string. All characters must be tracked, even spaces. Meaning, don't skip over spaces. Be sure to check the tests on this one to make sureSMiller4484
+ you're getting the right object output.
 
 **Usage Example:**  
 ```js
@@ -260,7 +261,7 @@ const company = [
 
 removeJerkFromCompany(company);
 
-console.log(company);
+//console.log(company);
 // → [ { name: "Alice", personality: "nice" } ]
 ```
 
@@ -294,8 +295,8 @@ Do not modify the passed in array! Be careful, is that `.sort`'s default behavio
 const unsortedNames = ['Charlie', 'Debbie', 'Alice', 'Bob'];
 const sortedNames = sortWords(unsortedNames);
 
-console.log(sortedNames); // ['Alice', 'Bob', 'Charlie', 'Debbie']
-console.log(unsortedNames); // ['Charlie', 'Debbie', 'Alice', 'Bob']
+//console.log(sortedNames); // ['Alice', 'Bob', 'Charlie', 'Debbie']
+//console.log(unsortedNames); // ['Charlie', 'Debbie', 'Alice', 'Bob']
 ```
 
 ### Question 15: sortNumbers
@@ -307,8 +308,8 @@ console.log(unsortedNames); // ['Charlie', 'Debbie', 'Alice', 'Bob']
 const unsortedNums = [1, 100, 14, 3, 2, 11];
 const sortedNums = sortNumbers(unsortedNums);
 
-console.log(sortedNums); // [1, 2, 3, 11, 14, 100]
-console.log(unsortedNums); // [1, 100, 14, 3, 2, 11]
+//console.log(sortedNums); // [1, 2, 3, 11, 14, 100]
+//console.log(unsortedNums); // [1, 100, 14, 3, 2, 11]
 ```
 
 ### Question 16: sortNumbersBetter
@@ -319,10 +320,10 @@ console.log(unsortedNums); // [1, 100, 14, 3, 2, 11]
 ```js
 const unsortedNums = [1, 100, 14, 3, 2, 11];
 const bigToSmall = sortNumbersBetter(unsortedNums, true);
-console.log(bigToSmall); // [100, 14, 11, 3, 2, 1]
+//console.log(bigToSmall); // [100, 14, 11, 3, 2, 1]
 
 const smallToBig = sortNumbersBetter(unsortedNums); // default param
-console.log(smallToBig); // [1, 2, 3, 11, 14, 100]
+//console.log(smallToBig); // [1, 2, 3, 11, 14, 100]
 ```
 
 ### Question 17: sortUsersByOrder
